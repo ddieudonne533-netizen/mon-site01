@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta=
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f7c9d4" />
+    <title>Une surprise pour toi ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="glow"></div>
+    <div id="fx"></div>
+    <div id="top"></div>
+
+    <!-- MUSIQUE : place ton fichier MP3 dans le même dossier que ce fichier et nomme-le exactement musique.mp3 -->
+    <audio id="musique" src="musique.mp3" loop preload="auto"></audio>
+    <button id="musicBtn" aria-label="Musique : activer / pause">🎵</button>
+
+    <!-- SCÈNE 1 : l’enveloppe -->
+    <main id="s1" class="scene on">
+      <button id="enveloppe" class="env" aria-label="Ouvrir l’enveloppe">
+        <span class="papier"></span>
+        <span class="env-body"
+          ><span class="env-texte"
+            >Une petite surprise pour toi,<br />ANNE ❤️</span
+          ></span
+        >
+        <span class="env-flap"></span>
+        <span class="env-seal">❤️</span>
+      </button>
+      <p class="hint">Touche l’enveloppe</p>
+    </main>
+
+    <!-- SCÈNE 2 : la lettre -->
+    <section id="s2" class="scene">
+      <article class="lettre" id="lettre">
+        <p class="l salut">Ma belle ❤️</p>
+        <p class="l">
+          Je ne sais pas toujours trouver les mots pour exprimer ce que je ressens, mais aujourd'hui, 
+          j'avais simplement envie de te rappeler quelque chose : tu es une personne vraiment spéciale à mes yeux.
+        </p>
+        <p class="l">
+          Il y a quelque chose chez toi que je ne saurais expliquer. Ton sourire, ta présence, 
+          ta façon d'être… Ce sont ces petits détails qui te rendent unique et qui me donnent toujours envie de te découvrir davantage.
+        </p>
+        <p class="l">
+          Je sais que tout n'est pas toujours parfait, que nous avons nos moments de bonheur,
+           nos incompréhensions et nos silences. Mais malgré tout, je ne veux pas que les difficultés effacent la beauté de ce que tu représentes pour moi.
+        </p>
+        <p class="l">
+          Je veux simplement que tu saches que tu comptes énormément.
+           Que ton sourire a de la valeur à mes yeux et que je souhaite te voir heureuse, épanouie et aimée...
+        </p>
+        <p class="1">
+          Je ne t'écris pas pour attendre quelque chose de toi. 
+          Je t'écris simplement parce que certaines 
+          personnes méritent qu'on leur rappelle à quel point elles sont précieuses.
+        </p>
+        <p class="1">
+          Et toi, mon bébé, tu en fais partie. ❤️
+        </p>
+        <p class="l">Alors, j’ai une question à te poser…</p>
+        <p class="l question">
+          Et si je te disais qu'il me reste encore une chose à te révéler… tu voudrais savoir ? ✨
+        </p>
+        <div class="l choix">
+          <button id="oui" class="btn">❤️ OUI</button>
+          <span class="place"
+            ><button id="non" class="btn">NON 🙈</button></span
+          >
+        </div>
+      </article>
+    </section>
+
+    <!-- SCÈNE 3 : la déclaration finale -->
+    <section id="s3" class="scene">
+      <div class="declaration">
+        <h2 class="d titre">✨ Mon dernier secret ✨😭❤️</h2>
+        <h3>Tu sais quoi, mon bébé ? ❤️</h3>
+        <p class="d">
+          Si j'ai créé ce petit monde, ce n'est pas simplement pour te surprendre.
+           C'est parce que tu mérites de te sentir spéciale, de sourire et de te rappeler
+            que quelque part, quelqu'un pense à toi avec beaucoup de tendresse.
+        </p>
+        <p class="d">
+          Je ne sais pas ce que demain nous réserve, 
+          mais je sais une chose : je suis heureux d'avoir croisé ton chemin. 
+          Et si cette petite aventure a réussi à te faire sourire, alors j'ai déjà 
+          obtenu ce que je voulais. ❤️
+        </p>
+        <p class="d">Je t’aime ❤️</p>
+        <p class="d signe">Daniel ❤️</p>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
